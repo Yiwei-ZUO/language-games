@@ -1,0 +1,15 @@
+lexicon,n_messages,topsim,bosdis
+compositional,120,1.0000,0.5506
+scrambled,120,0.6662,0.5506
+holistic,120,0.0129,0.0823
+pooling,6,-0.0008,0.1469
+baseline_seed0,18,0.3842,0.3027
+baseline_seed1,4,0.5414,0.6956
+baseline_seed2,8,0.4782,0.2392
+baseline_seed3,4,0.5368,0.7301
+baseline_seed4,4,0.5437,0.6525
+baseline_seed5,7,0.4309,0.0735
+baseline_seed6,3,0.6708,1.0000
+baseline_seed7,9,0.2854,0.4175
+baseline_seed8,10,0.4383,0.2708
+baseline_seed9,10,0.4829,0.5406
