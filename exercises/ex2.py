@@ -19,7 +19,9 @@ def make_lexicons() -> dict[str, Lexicon]:
     Returns:
         A dictionary mapping each code name to its object-to-message lexicon.
     """
-    # Give colour and size separate symbol ranges so both can be decoded after a swap.
+    # Use 0–3 for colour and 4–6 for size in both compositional codes.
+    # This gives (3, red, small) the message (3, 0, 4) before swapping.
+    # The separate ranges keep the message decodable when the order changes.
     compositional: Lexicon = {
         (digit, colour, size): (digit, colour, size + 4)
         for digit, colour, size in lg.OBJECTS

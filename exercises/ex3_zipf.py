@@ -101,6 +101,7 @@ def plot_length_cost(saved_runs: list[dict[str, Any]], scores: pd.DataFrame) -> 
         ax.set(xscale="log", yticks=range(1, 7), ylim=(0.7, 6.3),
                title=f"Cost {cost:g}\nρ = {rho_label}")
         ax.set_xticks([0.005, 0.01, 0.02, 0.05], ["0.5%", "1%", "2%", "5%"])
+        ax.set_xticks([], minor=True)  # Keep the automatic log labels from overlapping.
         ax.grid(axis="y", alpha=0.25)
 
     # Using the same seed keeps the assignment of frequency ranks fixed across costs.
