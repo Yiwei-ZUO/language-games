@@ -55,9 +55,10 @@ def result_file(condition, seed):
     return RESULTS / f"{condition}_seed{seed}.json"
 
 
-def accuracy(S, R, pool, K, **kw):
-    """Greedy accuracy on 1000 games; kw are options of lg.sample_batch."""
-    cands, t = lg.sample_batch(pool, 1000, K, **kw)
+def accuracy_prior(S, R, pool, K, weights):
+    """Accuracy when the objects follow the Zipfian prior: lg.evaluate always
+    draws the targets uniformly."""
+    cands, t = lg.sample_batch(pool, 1000, K, weights=weights)
     x = lg.one_hot(cands)
     with torch.no_grad():
         m, _, _, length = S(x[torch.arange(len(t)), t], greedy=True)
@@ -76,18 +77,17 @@ def train_and_score(condition, seed, **kw):
     torch.manual_seed(10_000 + seed)
     random.seed(10_000 + seed)
     np.random.seed(10_000 + seed)
-    everything = dict(distractor_pool=lg.OBJECTS)  # as in lg.evaluate
-    scores = dict(
-        acc_seen=accuracy(S, R, train_pool, cfg["K"], **everything),
-        acc_unseen=accuracy(S, R, test_pool, cfg["K"], **everything),
-        acc_hard_seen=accuracy(S, R, train_pool, cfg["K"], hard=True, **everything),
-        acc_hard_unseen=accuracy(S, R, test_pool, cfg["K"], hard=True, **everything))
+    scores = {}
+    for hard, name in [(False, "acc"), (True, "acc_hard")]:
+        for split, pool in [("seen", train_pool), ("unseen", test_pool)]:
+            games = lg.evaluate(S, R, pool, K=cfg["K"], hard=hard)
+            scores[f"{name}_{split}"] = games.correct.mean()
 
     prior = None
     if cfg["zipf"]:
         # The ranks of the objects depend on the seed: same call as in lg.train
         weights = lg.zipf_weights(train_pool, cfg["zipf"], seed)
-        scores["acc_prior"] = accuracy(S, R, train_pool, cfg["K"], weights=weights)
+        scores["acc_prior"] = accuracy_prior(S, R, train_pool, cfg["K"], weights)
         prior = list(zip(train_pool, weights))
 
     lex = lg.messages(S)
