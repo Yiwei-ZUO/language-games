@@ -1,0 +1,2642 @@
+[
+  {
+    "prior": "skewed",
+    "seed": 0,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 1,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 2,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 3,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 4,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 5,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,1,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 6,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 7,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 8,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 9,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 10,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 11,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 12,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 13,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 14,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 15,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 16,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 17,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 18,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,1",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 19,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 20,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 21,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,0",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 22,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 23,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 24,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 25,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 26,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 27,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 28,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,0",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 29,
+    "steps": 3000,
+    "method": "No baseline",
+    "settings": {
+      "baseline": false,
+      "beta": 0.0,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,0",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 0,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,0,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 1,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 2,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 3,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 4,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 5,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,1,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 6,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 7,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 8,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,0",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 9,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 10,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 11,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 12,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 13,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,0",
+    "receiver_map": "1,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 14,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 15,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 16,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 17,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 18,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 19,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 20,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 21,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,0",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 22,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 23,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 24,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 25,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 26,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 27,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 28,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 29,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.01",
+    "settings": {
+      "baseline": true,
+      "beta": 0.01,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 0,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,0,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 1,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 2,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 3,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 4,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 5,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,1,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 6,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 7,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 8,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 9,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 10,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 11,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 12,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 13,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,0",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 14,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 15,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 16,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 17,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 18,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 19,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 20,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 21,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,0",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 22,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 23,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 24,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "1,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 25,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "0,1,1",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 26,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 27,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.5,
+    "sender_map": "2,0,0",
+    "receiver_map": "0,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 28,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 29,
+    "steps": 3000,
+    "method": "Entropy \u03b2 = 0.05",
+    "settings": {
+      "baseline": true,
+      "beta": 0.05,
+      "lr": 0.05
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 0,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 1,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 2,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "0,1,2",
+    "receiver_map": "0,1,2",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 3,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "0,2,1",
+    "receiver_map": "0,2,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 4,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,2",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 5,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.5,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 6,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 7,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 8,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 9,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 10,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 11,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 12,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "0,1,2",
+    "receiver_map": "0,1,2",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 13,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 14,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 15,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 0.800000011920929,
+    "sender_map": "1,0,0",
+    "receiver_map": "1,0,0",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 16,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 17,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,0,2",
+    "receiver_map": "1,0,2",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 18,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 19,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 0.800000011920929,
+    "sender_map": "2,1,1",
+    "receiver_map": "0,1,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 20,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 21,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 22,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 0.800000011920929,
+    "sender_map": "0,2,2",
+    "receiver_map": "0,0,1",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 23,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 24,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 25,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "0,2,1",
+    "receiver_map": "0,2,1",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 26,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,0,1",
+    "receiver_map": "1,2,0",
+    "history": [
+      0.5,
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 27,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "2,1,0",
+    "receiver_map": "2,1,0",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 28,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "prior": "skewed",
+    "seed": 29,
+    "steps": 3000,
+    "method": "Learning rate 0.2",
+    "settings": {
+      "baseline": true,
+      "beta": 0.0,
+      "lr": 0.2
+    },
+    "success": 1.0,
+    "sender_map": "1,2,0",
+    "receiver_map": "2,0,1",
+    "history": [
+      0.5,
+      0.800000011920929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+]
